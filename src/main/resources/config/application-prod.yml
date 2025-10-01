@@ -50,8 +50,8 @@ spring:
   mail:
     host: localhost
     port: 25
-    username:
-    password:
+    username: root
+    password: root
   thymeleaf:
     cache: true
 
